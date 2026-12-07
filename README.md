@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://faranmustafa.github.io/Portfolio/">
+  <a href="https://faranmustafa.vercel.app/">
     <img src="./assets/profile-header.svg" alt="Faran Mustafa — Backend and Full Stack Engineer. Complexity, made clear." width="100%" />
   </a>
 </p>
@@ -9,13 +9,13 @@
 </p>
 
 <p align="center">
-  <a href="https://faranmustafa.github.io/Portfolio/"><strong>Explore my portfolio ↗</strong></a>
+  <a href="https://faranmustafa.vercel.app/"><strong>Explore my portfolio ↗</strong></a>
   &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/faranmustafa/">LinkedIn</a>
   &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="mailto:faran.mustafa.dev@gmail.com">Email me</a>
   &nbsp;&nbsp; / &nbsp;&nbsp;
-  <a href="https://faranmustafa.github.io/Portfolio/assets/Faran-Mustafa-Resume.pdf">Résumé ↓</a>
+  <a href="https://faranmustafa.vercel.app/assets/Faran-Mustafa-Resume.pdf">Résumé ↓</a>
 </p>
 
 <br />
@@ -70,13 +70,13 @@ Contributed a **GoCV-to-WebRTC example** that was incorporated into Pion's examp
 </td>
 <td width="50%" valign="top">
 
-<a href="https://faranmustafa.github.io/Portfolio/#work"><img src="./assets/selected-work.svg" alt="Selected engineering work: retail systems, Kafka reliability, and FastAPI services" width="100%" /></a>
+<a href="https://faranmustafa.vercel.app/#work"><img src="./assets/selected-work.svg" alt="Selected engineering work: retail systems, Kafka reliability, and FastAPI services" width="100%" /></a>
 
 ### The engineering behind the work
 
 Explore illustrated case studies covering **POS transaction capture, device operations, Kafka recovery, and migration to FastAPI services**—with my contribution explained.
 
-[Explore selected work ↗](https://faranmustafa.github.io/Portfolio/#work)
+[Explore selected work ↗](https://faranmustafa.vercel.app/#work)
 
 </td>
 </tr>
@@ -124,5 +124,5 @@ Explore illustrated case studies covering **POS transaction capture, device oper
   <strong>Have a system to build—or a good problem to solve?</strong><br /><br />
   <a href="mailto:faran.mustafa.dev@gmail.com">Let's talk ↗</a>
   &nbsp;·&nbsp;
-  <a href="https://faranmustafa.github.io/Portfolio/">See the work ↗</a>
+  <a href="https://faranmustafa.vercel.app/">See the work ↗</a>
 </p>
